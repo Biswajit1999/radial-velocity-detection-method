@@ -151,7 +151,7 @@ footer a:hover { color: var(--accent); }
 .related a { font-weight: 600; }
 .hero-banner { margin: 1.5rem 0 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
 .hero-banner img { width: 100%; height: auto; display: block; }
-.ai-credit { color: var(--muted); font-size: .72rem; font-style: italic; margin: .5rem 0 0; }
+
 html { scroll-behavior: smooth; }
 header.hero { position: relative; overflow: hidden; }
 #starfield { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
@@ -227,10 +227,7 @@ header.hero > * { position: relative; z-index: 1; }
     </div>
   </header>
 
-  <div class="hero-banner">
-    <img src="images/hero.png" alt="Artist's concept of a star wobbling due to an orbiting planet's gravity">
-  </div>
-  <p class="ai-credit">AI-generated artist's concept of a star's Doppler wobble — not a real photograph. The quantitative figure is generated from the explicitly declared synthetic injection; published target parameters and population counts are identified separately.</p>
+  <p class="muted"><a href="figures/radial_velocity_recovery.png">View the synthetic injection–recovery diagnostic</a>.</p>
 
   <nav class="toc">
     <h2>Contents</h2>
@@ -264,10 +261,7 @@ header.hero > * { position: relative; z-index: 1; }
       <li><strong>1/√(1−e²)</strong> boosts K for eccentric orbits, since the star moves fastest at periastron (closest approach) — a circular orbit (e=0) gives the smallest K for a given period and mass.</li>
     </ul>
     <p>Jupiter induces a wobble of about 12.5 m/s on the Sun; Earth induces about 9 cm/s — three orders of magnitude smaller, and still below what any current instrument can measure for a true Earth twin around a Sun-like star. That gap is the central engineering challenge of the entire method.</p>
-    <div class="figure">
-      <img src="images/closeup.png" alt="Close-up concept of a stellar absorption-line spectrum shifting under Doppler motion">
-      <p class="ai-credit">AI-generated close-up concept of a Doppler-shifting stellar spectrum — not an actual observation.</p>
-    </div>
+    
   </section>
 
   <section id="eccentric">
@@ -352,10 +346,7 @@ K = (2π·G / P)^(1/3) × Mp / (Mstar+Mp)^(2/3) / √(1−e²)
       <div class="stat"><span>Via direct imaging</span><strong>98 (~2%)</strong></div>
     </div>
     <p>Radial velocity is the second most productive detection method, and — unlike transit photometry — it does not require a lucky edge-on alignment to work at all (only a non-zero inclination), which made it the method of choice throughout the 1990s and 2000s before wide-field transit surveys took over as the dominant discovery channel. It remains essential today not as a primary discovery method but as the standard way to <em>confirm</em> transiting candidates and measure their true masses: major facilities driving this include <strong>HARPS</strong> (La Silla, ~1 m/s precision), <strong>ESPRESSO</strong> (VLT, sub-m/s precision), and <strong>Keck/HIRES</strong>, among others.</p>
-    <div class="figure">
-      <img src="images/instrument.png" alt="AI-generated illustration of the HARPS spectrograph at La Silla Observatory">
-      <p class="ai-credit">AI-generated illustration of the HARPS spectrograph at La Silla Observatory, whose ~1 m/s precision is the noise level this repo's own simulation uses. Not an official observatory photograph — see <a href="https://www.eso.org/public/teles-instr/lasilla/3p6/harps/">ESO/HARPS</a> for real imagery.</p>
-    </div>
+    <p class="muted">Official facility information: <a href="https://www.eso.org/public/teles-instr/lasilla/3p6/harps/">ESO/HARPS</a>.</p>
   </section>
 
   <div class="figure">
