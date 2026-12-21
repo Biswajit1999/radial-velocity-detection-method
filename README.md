@@ -7,11 +7,7 @@
 
 
 
-<p align="center">
-  <img src="images/hero.png" alt="Artist's concept of a star wobbling due to an orbiting planet" width="360">
-</p>
-
-<p align="center"><em>AI-generated artist's concept — not a real photograph. The quantitative figure below is generated from the explicitly declared synthetic injection.</em></p>
+**Analysis figure:** [Synthetic injection–recovery diagnostic](figures/radial_velocity_recovery.png).
 
 The method that found the first exoplanet around a Sun-like star: watch
 a star's spectral lines shift back and forth as an orbiting planet's
