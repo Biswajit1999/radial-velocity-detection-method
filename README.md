@@ -21,6 +21,12 @@ pipeline by injecting a known signal and recovering it.
 
 Related, from the same author: [Jana's RV Doppler Observatory](https://biswajit1999.github.io/Jana-s-RV-Doppler-Observatory/), an earlier radial-velocity lab covering related Doppler-spectroscopy analysis.
 
+## Research interpretation and skills demonstrated
+
+The synthetic benchmark recovers K = 92.00 ± 0.33 m/s from 60 visits, corresponding to 0.36% relative reported amplitude uncertainty. The recovered period differs from the injection by 0.0003 days (25.92 seconds). Zero exceedances in 1,000 white-noise trials give a plus-one estimate of 1/1001, conditional on the simulated cadence and noise.
+
+**Skills demonstrated:** Kepler equation solving, Doppler spectroscopy, nonlinear least squares, periodograms and empirical false-alarm calibration. Stellar activity and real instrument offsets require separate validation.
+
 ## Research evidence and downloads
 
 
